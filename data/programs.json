@@ -1,0 +1,72 @@
+{
+    "11": {
+        "50": {
+            "name": "Teknik Informatika",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        },
+        "51": {
+            "name": "Sistem Informasi",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        },
+        "52": {
+            "name": "Sistem Komputer",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        }
+    },
+    "31": {
+        "50": {
+            "name": "Manajemen",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        },
+        "51": {
+            "name": "Akuntansi",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        }
+    },
+    "41": {
+        "50": {
+            "name": "Hubungan Internasional",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        },
+        "51": {
+            "name": "Kriminologi",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        }
+    },
+    "51": {
+        "50": {
+            "name": "Teknik Elektro",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        },
+        "51": {
+            "name": "Teknik Arsitektur",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        }
+    },
+    "71": {
+        "50": {
+            "name": "Ilmu Komunikasi",
+            "degree_level": "S1",
+            "registration_range": [1, 10],
+            "registration_padding": 4
+        }
+    }
+}

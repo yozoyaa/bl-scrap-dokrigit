@@ -1,0 +1,22 @@
+{
+    "11": {
+        "name": "Fakultas Teknologi Informasi",
+        "programs": ["50", "51", "52"]
+    },
+    "31": {
+        "name": "Fakultas Ekonomi dan Bisnis",
+        "programs": ["50", "51"]
+    },
+    "41": {
+        "name": "Fakultas Ilmu Sosial dan Ilmu Politik",
+        "programs": ["50", "51"]
+    },
+    "51": {
+        "name": "Fakultas Teknik",
+        "programs": ["50", "51"]
+    },
+    "71": {
+        "name": "Fakultas Ilmu Komunikasi",
+        "programs": ["50"]
+    }
+}
